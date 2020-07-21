@@ -1,5 +1,3 @@
-# Planificaciones Semanales
-Este repositorio está dedicado a la planificación semanal. Vamos a realizar la presentación.
 ## Planificación semana 12: 29 de junio al 5 de julio 2020
 ![](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-edpaladines2/blob/master/Planificaci%C3%B3n%20semana%2012%20.29%20de%20junio%20al%205%20de%20julio%202020.PNG)
 * **Hito más importante de la semana**: Realización de una tabla con todas las dataset consultadas con el análisis de los atributos que contiene cada una.
